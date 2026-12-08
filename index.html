@@ -3,337 +3,303 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#14121c">
+  <meta name="theme-color" content="#0b1729">
   <meta name="description" content="Portofolio Valsha Sefitania Putri — Human Resources, HR Administration, Recruitment, dan HR Operations.">
   <title>Valsha Sefitania Putri | HR Portfolio</title>
   <style>
     :root {
-      --bg: #f6f4ef;
-      --surface: #ffffff;
-      --ink: #14121c;
-      --ink-2: #2a2735;
-      --muted: #6c6879;
-      --line: #e4e0d8;
-      --accent: #c2552f;
-      --accent-soft: #f7e6dd;
-      --gold: #d9a24a;
-      --radius: 18px;
-      --width: 1120px;
+      --navy: #0b1729;
+      --navy-2: #12233b;
+      --navy-3: #1b3049;
+      --cream: #f7f4ed;
+      --paper: #fffdf8;
+      --ink: #101a2a;
+      --muted: #5f6b7d;
+      --line: #e2dcd0;
+      --gold: #c8a05a;
+      --gold-soft: #f0e3c8;
+      --radius: 4px;
+      --width: 1140px;
       --sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
       --mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", Consolas, monospace;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
     body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: var(--sans);
-      line-height: 1.65;
+      margin: 0; background: var(--cream); color: var(--ink);
+      font-family: var(--sans); line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
     a { color: inherit; text-decoration: none; }
-    img { max-width: 100%; display: block; }
-    .wrap { width: min(var(--width), calc(100% - 48px)); margin: 0 auto; }
-    .skip {
-      position: absolute; left: -9999px; top: 0;
-      background: var(--ink); color: #fff; padding: 10px 16px; z-index: 100;
-    }
-    .skip:focus { left: 12px; top: 12px; }
+    .wrap { width: min(var(--width), calc(100% - 52px)); margin: 0 auto; }
+    .skip { position: absolute; left: -9999px; }
+    .skip:focus { left: 12px; top: 12px; z-index: 99; background: var(--navy); color: #fff; padding: 10px 16px; }
 
-    /* ---------- Header ---------- */
+    /* ---------- Top bar ---------- */
     header {
       position: sticky; top: 0; z-index: 50;
-      background: rgba(246, 244, 239, .82);
-      backdrop-filter: blur(16px) saturate(140%);
-      border-bottom: 1px solid rgba(228, 224, 216, .9);
+      background: rgba(11, 23, 41, .92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(200, 160, 90, .22);
     }
     nav {
-      min-height: 74px; display: flex; align-items: center;
-      justify-content: space-between; gap: 24px;
+      min-height: 70px; display: flex; align-items: center;
+      justify-content: space-between; gap: 22px; color: #f4efe4;
     }
     .brand {
-      display: inline-flex; align-items: center; gap: 10px;
-      font-weight: 800; letter-spacing: -.02em; font-size: .98rem;
+      display: flex; align-items: center; gap: 12px;
+      font-size: .94rem; font-weight: 700; letter-spacing: -.01em;
     }
     .brand-mark {
-      display: grid; place-items: center;
-      width: 32px; height: 32px; border-radius: 9px;
-      background: var(--ink); color: #fff;
-      font-size: .72rem; font-weight: 800; letter-spacing: .04em;
+      width: 30px; height: 30px; display: grid; place-items: center;
+      border: 1px solid var(--gold); color: var(--gold);
+      font-family: var(--mono); font-size: .62rem; letter-spacing: .08em;
     }
-    .brand span { color: var(--accent); }
-    .nav-links { display: flex; align-items: center; gap: 26px; font-size: .86rem; color: var(--muted); }
-    .nav-links a { position: relative; padding: 4px 0; transition: color .2s ease; }
-    .nav-links a::after {
-      content: ""; position: absolute; left: 0; right: 100%; bottom: 0;
-      height: 2px; background: var(--accent); transition: right .25s ease;
+    .brand small {
+      display: block; font-family: var(--mono); font-size: .58rem;
+      letter-spacing: .2em; color: #9aa7b8; font-weight: 400; text-transform: uppercase;
     }
-    .nav-links a:hover { color: var(--ink); }
-    .nav-links a:hover::after { right: 0; }
-    .nav-cta {
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 9px 16px; border-radius: 999px;
-      background: var(--ink); color: #fff;
-      font-size: .82rem; font-weight: 650;
-      transition: transform .2s ease, background .2s ease;
+    .nav-links { display: flex; align-items: center; gap: 28px; font-size: .82rem; color: #c3cbd8; }
+    .nav-links a { transition: color .2s ease; }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-links .cta {
+      color: var(--navy); background: var(--gold); padding: 9px 17px;
+      font-weight: 650; letter-spacing: .01em; transition: background .2s ease, transform .2s ease;
     }
-    .nav-cta:hover { transform: translateY(-1px); background: var(--accent); }
+    .nav-links .cta:hover { background: #d9b473; transform: translateY(-1px); }
 
     /* ---------- Hero ---------- */
     .hero {
-      position: relative; overflow: hidden;
+      position: relative; overflow: hidden; color: #f4efe4;
       background:
-        radial-gradient(1100px 520px at 88% -10%, rgba(217, 162, 74, .18), transparent 60%),
-        radial-gradient(900px 480px at 8% 110%, rgba(194, 85, 47, .22), transparent 65%),
-        var(--ink);
-      color: #f7f4ee;
-      border-radius: 0 0 34px 34px;
+        radial-gradient(900px 460px at 78% 8%, rgba(200, 160, 90, .16), transparent 62%),
+        radial-gradient(700px 500px at 4% 96%, rgba(27, 48, 73, .9), transparent 70%),
+        var(--navy);
     }
-    .hero::after {
-      content: ""; position: absolute; inset: 0; pointer-events: none;
-      background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
-                        linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
-      background-size: 64px 64px;
-      mask-image: radial-gradient(70% 70% at 50% 0%, #000 20%, transparent 100%);
+    .hero::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+      background-image:
+        linear-gradient(rgba(200, 160, 90, .07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(200, 160, 90, .07) 1px, transparent 1px);
+      background-size: 88px 88px;
+      mask-image: linear-gradient(180deg, #000 10%, transparent 92%);
     }
-    .hero-inner {
-      position: relative; z-index: 1;
-      display: grid; grid-template-columns: 1.35fr .65fr;
-      gap: 56px; align-items: center;
-      padding: 96px 0 88px;
+    .hero .wrap {
+      position: relative; display: grid; grid-template-columns: 1.15fr .85fr;
+      gap: 64px; align-items: center; padding: 92px 0 84px;
     }
-    .eyebrow {
-      display: inline-flex; align-items: center; gap: 9px;
-      font-family: var(--mono); font-size: .7rem; font-weight: 600;
-      letter-spacing: .18em; text-transform: uppercase; color: var(--gold);
+    .label {
+      font-family: var(--mono); font-size: .68rem; letter-spacing: .22em;
+      text-transform: uppercase; color: var(--gold);
     }
-    .eyebrow::before {
-      content: ""; width: 22px; height: 1px; background: currentColor; opacity: .7;
-    }
-    h1 {
-      margin: 20px 0 22px;
-      font-size: clamp(2.6rem, 6.2vw, 5rem);
+    .slogan {
+      margin: 22px 0 0; font-size: clamp(2.55rem, 5.6vw, 4.6rem);
       line-height: 1.02; letter-spacing: -.045em; font-weight: 800;
+      text-transform: uppercase;
     }
-    h1 em {
-      font-style: normal; display: block;
-      background: linear-gradient(92deg, #f0b96a, #e0784c 70%);
-      -webkit-background-clip: text; background-clip: text; color: transparent;
+    .slogan em { font-style: normal; color: var(--gold); }
+    .hero-name {
+      margin: 26px 0 0; padding-top: 22px; border-top: 1px solid rgba(200, 160, 90, .28);
+      font-size: 1.15rem; font-weight: 650; letter-spacing: -.01em;
     }
-    .hero-copy { color: #c9c4d4; max-width: 560px; font-size: 1.03rem; margin: 0; }
-    .hero-copy strong { color: #f7f4ee; font-weight: 600; }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+    .hero-role {
+      margin: 6px 0 0; color: #b9c3d1; font-size: .9rem; letter-spacing: .02em;
+    }
+    .hero-role span + span::before { content: " · "; color: var(--gold); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
     .btn {
       display: inline-flex; align-items: center; gap: 8px;
-      padding: 13px 21px; border-radius: 999px;
-      border: 1px solid transparent; background: var(--accent); color: #fff;
-      font-size: .88rem; font-weight: 650;
-      transition: transform .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
+      padding: 13px 22px; font-size: .84rem; font-weight: 650;
+      border: 1px solid var(--gold); background: var(--gold); color: var(--navy);
+      transition: background .2s ease, color .2s ease, transform .2s ease;
     }
-    .btn:hover { transform: translateY(-2px); background: #a8451f; }
-    .btn.ghost { background: transparent; border-color: rgba(247, 244, 238, .28); color: #f7f4ee; }
-    .btn.ghost:hover { background: rgba(255, 255, 255, .08); border-color: rgba(247, 244, 238, .5); }
+    .btn:hover { background: #d9b473; transform: translateY(-2px); }
+    .btn.ghost { background: transparent; color: #f4efe4; border-color: rgba(244, 239, 228, .3); }
+    .btn.ghost:hover { border-color: var(--gold); color: var(--gold); background: transparent; }
 
-    .hero-card {
-      position: relative; background: rgba(255, 255, 255, .055);
-      border: 1px solid rgba(255, 255, 255, .13);
-      border-radius: var(--radius); padding: 26px;
-      backdrop-filter: blur(8px);
+    .photo-frame { position: relative; justify-self: end; width: 100%; max-width: 396px; }
+    .photo-frame::after {
+      content: ""; position: absolute; inset: 18px -18px -18px 18px;
+      border: 1px solid rgba(200, 160, 90, .45); z-index: 0;
     }
-    .monogram {
-      display: grid; place-items: center; aspect-ratio: 1.35;
-      border-radius: 12px;
-      background: linear-gradient(150deg, rgba(217, 162, 74, .25), rgba(194, 85, 47, .28));
-      border: 1px solid rgba(255, 255, 255, .12);
-      font-size: 3.1rem; font-weight: 800; letter-spacing: -.04em; color: #f6e7d6;
+    .photo {
+      position: relative; z-index: 1; aspect-ratio: 4 / 5; overflow: hidden;
+      background: linear-gradient(155deg, var(--navy-3), #0e1c30);
+      border: 1px solid rgba(200, 160, 90, .35);
+      display: grid; place-items: center;
     }
-    .hero-facts { margin-top: 20px; display: grid; gap: 14px; }
-    .hero-facts p { margin: 0; font-size: .82rem; color: #b6b0c4; }
-    .hero-facts strong {
-      display: block; color: #f7f4ee; font-size: .9rem;
-      font-weight: 600; margin-bottom: 2px;
+    .photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+    .photo .mono {
+      font-family: var(--serif); font-size: clamp(3.4rem, 7vw, 4.8rem);
+      letter-spacing: -.02em; color: rgba(240, 227, 200, .55);
+    }
+    .photo-caption {
+      position: relative; z-index: 1; margin-top: 30px;
+      display: flex; justify-content: space-between; gap: 12px;
+      font-family: var(--mono); font-size: .62rem; letter-spacing: .16em;
+      text-transform: uppercase; color: #93a0b2;
     }
 
-    /* ---------- Stats ---------- */
-    .stats { border-bottom: 1px solid var(--line); }
-    .stats-grid {
-      display: grid; grid-template-columns: repeat(3, 1fr);
-      gap: 24px; padding: 34px 0;
+    /* ---------- Marquee strip ---------- */
+    .strip {
+      background: var(--gold); color: var(--navy);
+      border-top: 1px solid #b48c43; border-bottom: 1px solid #b48c43;
     }
-    .stat { display: flex; align-items: baseline; gap: 12px; }
-    .stat b p { margin: 0; }
-    .stat-num {
-      font-size: 2rem; font-weight: 800; letter-spacing: -.04em;
-      color: var(--ink); line-height: 1;
+    .strip .wrap {
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      gap: 10px 28px; padding: 13px 0;
+      font-family: var(--mono); font-size: .66rem; letter-spacing: .18em; text-transform: uppercase;
     }
-    .stat p { margin: 0; color: var(--muted); font-size: .86rem; max-width: 190px; }
+    .strip span { display: inline-flex; align-items: center; gap: 10px; }
+    .strip span::before { content: ""; width: 5px; height: 5px; background: var(--navy); transform: rotate(45deg); }
 
     /* ---------- Sections ---------- */
-    section { padding: 86px 0; border-top: 1px solid var(--line); }
-    .section-head {
-      display: grid; grid-template-columns: .5fr 1.5fr; gap: 44px;
-      margin-bottom: 46px; align-items: start;
-    }
-    .section-no {
-      font-family: var(--mono); color: var(--accent);
-      font-size: .74rem; letter-spacing: .16em; font-weight: 600; padding-top: 12px;
+    section { padding: 92px 0; }
+    .sec-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; margin-bottom: 44px; }
+    .sec-title { display: flex; align-items: baseline; gap: 18px; }
+    .sec-num {
+      font-family: var(--serif); font-size: clamp(2.4rem, 5vw, 3.6rem);
+      line-height: 1; color: transparent; -webkit-text-stroke: 1px var(--gold);
+      letter-spacing: -.03em;
     }
     h2 {
-      margin: 0; font-size: clamp(1.9rem, 3.6vw, 2.8rem);
-      line-height: 1.12; letter-spacing: -.035em; font-weight: 750;
+      margin: 0; font-size: clamp(1.55rem, 3vw, 2.2rem);
+      letter-spacing: -.03em; line-height: 1.15; font-weight: 750;
     }
-    .section-intro { color: var(--muted); max-width: 620px; margin: 14px 0 0; }
+    .sec-note { color: var(--muted); font-size: .84rem; max-width: 330px; text-align: right; }
 
-    /* ---------- About ---------- */
-    .about-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; }
-    .about-copy p { margin: 0 0 16px; color: var(--muted); }
+    /* About */
+    .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 60px; }
+    .about-copy p { margin: 0 0 16px; color: var(--muted); font-size: 1rem; }
     .about-copy p:last-child { margin-bottom: 0; }
-    .fact-card {
-      background: var(--surface); border: 1px solid var(--line);
-      border-radius: var(--radius); padding: 8px 24px;
-      box-shadow: 0 18px 40px -32px rgba(20, 18, 28, .5);
-    }
+    .facts { border-top: 1px solid var(--line); }
     .fact {
       display: flex; justify-content: space-between; gap: 18px;
-      padding: 15px 0; border-bottom: 1px solid var(--line); font-size: .9rem;
+      padding: 14px 0; border-bottom: 1px solid var(--line); font-size: .88rem;
     }
-    .fact:last-child { border-bottom: 0; }
-    .fact span:first-child { color: var(--muted); }
-    .fact span:last-child { text-align: right; font-weight: 600; }
+    .fact span:first-child { color: var(--muted); font-family: var(--mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; }
+    .fact span:last-child { font-weight: 600; text-align: right; }
 
-    /* ---------- Skills ---------- */
-    .skill-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .skill {
-      position: relative; background: var(--surface);
-      border: 1px solid var(--line); border-radius: var(--radius);
-      padding: 26px 24px 24px; min-height: 172px;
-      transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    /* Competences */
+    .comp-grid { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
+    .comp {
+      position: relative; padding: 26px 30px 26px 0;
+      border-bottom: 1px solid var(--line);
     }
-    .skill:hover {
-      transform: translateY(-4px); border-color: #d8d1c4;
-      box-shadow: 0 26px 46px -34px rgba(20, 18, 28, .55);
+    .comp:nth-child(odd) { padding-right: 44px; }
+    .comp:nth-child(even) { padding-left: 44px; border-left: 1px solid var(--line); }
+    .comp-no {
+      font-family: var(--mono); font-size: .66rem; letter-spacing: .18em; color: var(--gold);
     }
-    .skill small {
-      font-family: var(--mono); color: var(--accent);
-      font-size: .7rem; letter-spacing: .14em; font-weight: 600;
+    .comp h3 { margin: 10px 0 6px; font-size: 1.05rem; letter-spacing: -.015em; font-weight: 700; }
+    .comp p { margin: 0; color: var(--muted); font-size: .88rem; max-width: 380px; }
+    .comp::after {
+      content: "→"; position: absolute; right: 26px; bottom: 24px;
+      color: var(--gold); opacity: 0; transition: opacity .25s ease, transform .25s ease;
     }
-    .skill h3 { margin: 16px 0 8px; font-size: 1.06rem; letter-spacing: -.02em; font-weight: 700; }
-    .skill p { margin: 0; color: var(--muted); font-size: .87rem; }
-    .skill::after {
-      content: ""; position: absolute; right: 22px; top: 24px;
-      width: 6px; height: 6px; border-radius: 50%; background: var(--gold); opacity: .55;
-    }
+    .comp:hover::after { opacity: 1; transform: translateX(4px); }
 
-    /* ---------- Experience ---------- */
-    .timeline { position: relative; padding-left: 30px; }
-    .timeline::before {
-      content: ""; position: absolute; left: 5px; top: 10px; bottom: 10px;
-      width: 1px; background: linear-gradient(var(--line), var(--line) 70%, transparent);
+    /* Showcase */
+    .showcase { background: var(--navy); color: #f4efe4; }
+    .showcase .sec-note { color: #a4b0c0; }
+    .showcase .sec-num { -webkit-text-stroke-color: rgba(200, 160, 90, .8); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card {
+      display: flex; flex-direction: column; justify-content: space-between;
+      min-height: 236px; padding: 24px;
+      background: var(--navy-2); border: 1px solid rgba(200, 160, 90, .22);
+      transition: border-color .25s ease, transform .25s ease, background .25s ease;
     }
-    .job { position: relative; padding: 0 0 38px 14px; }
-    .job:last-child { padding-bottom: 0; }
-    .job::before {
-      content: ""; position: absolute; left: -30px; top: 8px;
-      width: 11px; height: 11px; border-radius: 50%;
-      background: var(--bg); border: 2px solid var(--accent);
+    .card:hover { border-color: var(--gold); transform: translateY(-4px); background: #16293f; }
+    .card .tag {
+      font-family: var(--mono); font-size: .62rem; letter-spacing: .18em;
+      text-transform: uppercase; color: var(--gold);
     }
-    .job:first-child::before { background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
-    .job-date {
-      font-family: var(--mono); font-size: .74rem; letter-spacing: .06em;
-      color: var(--muted); text-transform: uppercase;
-    }
-    .job-body {
-      margin-top: 10px; background: var(--surface);
-      border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px;
-    }
-    .job:first-child .job-body { border-color: #e8d3c6; box-shadow: 0 20px 40px -34px rgba(194, 85, 47, .6); }
-    .job h3 { margin: 0; font-size: 1.1rem; letter-spacing: -.02em; font-weight: 700; }
-    .job-company { color: var(--accent); font-weight: 600; font-size: .88rem; margin: 4px 0 12px; }
-    .job ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: .9rem; }
-    .job li + li { margin-top: 6px; }
-
-    /* ---------- Education ---------- */
-    .education {
-      display: flex; justify-content: space-between; align-items: center; gap: 28px;
-      background: linear-gradient(120deg, #fdf3ea, #f8efe1);
-      border: 1px solid #ecdcc9; border-radius: var(--radius); padding: 32px 34px;
-    }
-    .education h3 { margin: 0; font-size: 1.1rem; letter-spacing: -.02em; }
-    .education p { margin: 6px 0 0; color: var(--muted); font-size: .9rem; }
-    .education .year {
-      font-family: var(--mono); color: #a2602f; font-size: .78rem;
-      font-weight: 600; letter-spacing: .06em; white-space: nowrap;
-      background: rgba(255,255,255,.65); border: 1px solid #ecdcc9;
-      padding: 7px 12px; border-radius: 999px;
+    .card h3 { margin: 16px 0 8px; font-size: 1.06rem; letter-spacing: -.015em; font-weight: 650; }
+    .card p { margin: 0; color: #aeb9c8; font-size: .86rem; }
+    .card .meta {
+      margin-top: 26px; padding-top: 14px; border-top: 1px solid rgba(200, 160, 90, .2);
+      font-family: var(--mono); font-size: .64rem; letter-spacing: .1em;
+      text-transform: uppercase; color: #8e9bad;
     }
 
-    /* ---------- Contact ---------- */
-    .contact {
-      background: var(--ink-2); color: #f7f4ee; border-top: 0;
-      position: relative; overflow: hidden;
+    /* Experience */
+    .jobs { border-top: 1px solid var(--line); }
+    .job {
+      display: grid; grid-template-columns: .42fr 1.58fr; gap: 40px;
+      padding: 28px 0; border-bottom: 1px solid var(--line);
     }
-    .contact::before {
-      content: ""; position: absolute; right: -80px; top: -120px;
-      width: 420px; height: 420px; border-radius: 50%;
-      background: radial-gradient(circle, rgba(194, 85, 47, .35), transparent 65%);
-    }
-    .contact .wrap { position: relative; }
-    .contact .eyebrow { color: var(--gold); }
-    .contact h2 { max-width: 640px; margin: 18px 0 18px; color: #fff; }
-    .contact-copy { color: #bdb7c9; max-width: 540px; margin: 0; }
-    .contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; }
-    .contact-item {
-      border: 1px solid rgba(255,255,255,.14); border-radius: 14px;
-      padding: 18px 20px; background: rgba(255,255,255,.03);
-      transition: border-color .2s ease, background .2s ease;
-    }
-    .contact-item:hover { border-color: rgba(255,255,255,.3); background: rgba(255,255,255,.06); }
-    .contact-item small {
-      display: block; color: #9d97ab; font-family: var(--mono);
-      font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px;
-    }
-    .contact-item a { font-size: .91rem; overflow-wrap: anywhere; }
-    .contact-item a:hover { color: #f0b96a; }
+    .job-when { font-family: var(--mono); font-size: .7rem; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; line-height: 1.9; }
+    .job-when b { display: block; color: var(--ink); font-weight: 600; letter-spacing: .04em; }
+    .job h3 { margin: 0; font-size: 1.08rem; letter-spacing: -.02em; font-weight: 700; }
+    .job-company { color: #9a7434; font-size: .86rem; font-weight: 600; margin: 3px 0 10px; }
+    .job ul { margin: 0; padding-left: 17px; color: var(--muted); font-size: .89rem; }
+    .job li + li { margin-top: 5px; }
 
-    footer { background: var(--ink-2); color: #8f899e; padding: 26px 0; font-size: .78rem; }
-    footer .wrap {
-      display: flex; justify-content: space-between; gap: 14px;
-      border-top: 1px solid rgba(255,255,255,.1); padding-top: 22px;
+    /* Education */
+    .edu {
+      display: flex; justify-content: space-between; align-items: center; gap: 26px;
+      background: var(--paper); border: 1px solid var(--line); border-left: 3px solid var(--gold);
+      padding: 28px 32px;
     }
+    .edu h3 { margin: 0; font-size: 1.04rem; letter-spacing: -.015em; }
+    .edu p { margin: 5px 0 0; color: var(--muted); font-size: .87rem; }
+    .edu .year { font-family: var(--mono); font-size: .7rem; letter-spacing: .1em; color: #8a6a2e; text-transform: uppercase; white-space: nowrap; }
 
-    /* ---------- Reveal ---------- */
-    .reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s ease; }
+    /* Connect */
+    .connect { background: var(--navy-2); color: #f4efe4; }
+    .connect .label { color: var(--gold); }
+    .connect h2 { color: #fff; margin: 18px 0 16px; font-size: clamp(1.8rem, 4vw, 2.8rem); max-width: 640px; }
+    .connect .lead { color: #b6c0ce; max-width: 520px; margin: 0; }
+    .links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 44px; border-top: 1px solid rgba(200, 160, 90, .25); }
+    .link {
+      padding: 22px 26px 22px 0; border-bottom: 1px solid rgba(200, 160, 90, .15);
+      transition: color .2s ease;
+    }
+    .link + .link { padding-left: 26px; border-left: 1px solid rgba(200, 160, 90, .15); }
+    .link small {
+      display: block; font-family: var(--mono); font-size: .62rem;
+      letter-spacing: .18em; text-transform: uppercase; color: #8e9bad; margin-bottom: 8px;
+    }
+    .link a { font-size: .92rem; overflow-wrap: anywhere; }
+    .link a:hover { color: var(--gold); }
+
+    footer {
+      background: var(--navy); color: #8b97a8;
+      padding: 22px 0; font-size: .74rem;
+    }
+    footer .wrap { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    footer span:last-child { font-family: var(--mono); letter-spacing: .12em; text-transform: uppercase; font-size: .62rem; }
+
+    .reveal { opacity: 0; transform: translateY(14px); transition: opacity .65s ease, transform .65s ease; }
     .reveal.is-visible { opacity: 1; transform: none; }
-
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       .reveal { opacity: 1; transform: none; transition: none; }
-      * { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+      * { transition-duration: .01ms !important; }
     }
 
-    @media (max-width: 900px) {
-      .hero-inner { grid-template-columns: 1fr; gap: 40px; padding: 74px 0 70px; }
-      .hero-card { max-width: 420px; }
-      .section-head { grid-template-columns: 1fr; gap: 12px; }
-      .section-no { padding-top: 0; }
+    @media (max-width: 980px) {
+      .hero .wrap { grid-template-columns: 1fr; gap: 46px; padding: 70px 0 66px; }
+      .photo-frame { justify-self: start; max-width: 340px; }
       .about-grid { grid-template-columns: 1fr; gap: 32px; }
-      .skill-grid { grid-template-columns: 1fr 1fr; }
+      .cards { grid-template-columns: 1fr 1fr; }
+      .sec-head { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .sec-note { text-align: left; }
     }
     @media (max-width: 720px) {
       .wrap { width: calc(100% - 36px); }
-      .nav-links a:not(.nav-cta) { display: none; }
-      .stats-grid { grid-template-columns: 1fr; gap: 16px; padding: 28px 0; }
-      section { padding: 64px 0; }
-      .contact-grid { grid-template-columns: 1fr; }
-      .education { flex-direction: column; align-items: flex-start; padding: 26px; }
-      footer .wrap { flex-direction: column; }
-      .hero { border-radius: 0 0 24px 24px; }
-    }
-    @media (max-width: 480px) {
-      .skill-grid { grid-template-columns: 1fr; }
-      .btn { width: 100%; justify-content: center; }
-      .actions { gap: 10px; }
+      .nav-links a:not(.cta) { display: none; }
+      section { padding: 66px 0; }
+      .comp-grid { grid-template-columns: 1fr; }
+      .comp:nth-child(odd), .comp:nth-child(even) { padding-left: 0; padding-right: 0; border-left: 0; }
+      .cards { grid-template-columns: 1fr; }
+      .job { grid-template-columns: 1fr; gap: 10px; }
+      .links { grid-template-columns: 1fr; }
+      .link + .link { padding-left: 0; border-left: 0; }
+      .edu { flex-direction: column; align-items: flex-start; }
+      .hero-actions .btn { flex: 1 1 auto; justify-content: center; }
     }
   </style>
 </head>
@@ -342,120 +308,152 @@
 
   <header>
     <nav class="wrap" aria-label="Navigasi utama">
-      <a class="brand" href="#home">
+      <a class="brand" href="#top">
         <span class="brand-mark">VSP</span>
-        Valsha<span>.</span>
+        <span>Valsha Sefitania Putri<small>Human Resources</small></span>
       </a>
       <div class="nav-links">
         <a href="#about">Tentang</a>
-        <a href="#skills">Keahlian</a>
+        <a href="#competences">Competences</a>
+        <a href="#showcase">Showcase</a>
         <a href="#experience">Pengalaman</a>
-        <a href="#contact" class="nav-cta">Hubungi Saya</a>
+        <a href="#connect" class="cta">Connect</a>
       </div>
     </nav>
   </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="wrap hero-inner">
-        <div class="reveal is-visible">
-          <div class="eyebrow">Personal Portfolio · Human Resources</div>
-          <h1>Valsha Sefitania<em>Putri.</em></h1>
-          <p class="hero-copy">
-            <strong>HR Generalist · HR Administration · Employee Relations · HR Operations</strong><br>
-            Berpengalaman dalam administrasi operasional manufaktur dan sedang mengembangkan kontribusi di bidang Human Resources, khususnya administrasi HR dan recruitment.
-          </p>
-          <div class="actions">
-            <a class="btn" href="#contact">Hubungi Saya <span aria-hidden="true">↗</span></a>
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <div class="label">Portfolio · Human Resources · 2026</div>
+          <h1 class="slogan">Where people<br>meet <em>process.</em></h1>
+          <div class="hero-name">Valsha Sefitania Putri</div>
+          <p class="hero-role"><span>HR Generalist</span><span>HR Administration</span><span>Recruitment</span></p>
+          <div class="hero-actions">
+            <a class="btn" href="#connect">Hubungi Saya ↗</a>
             <a class="btn ghost" href="https://www.linkedin.com/in/valsha-sefitania-putri-994023191" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
           </div>
         </div>
 
-        <aside class="hero-card reveal" aria-label="Ringkasan profil">
-          <div class="monogram" aria-hidden="true">VSP</div>
-          <div class="hero-facts">
-            <p><strong>Lokasi</strong>Jawa Barat, Indonesia</p>
-            <p><strong>Fokus</strong>HR Administration &amp; Recruitment</p>
-            <p><strong>Latar belakang</strong>S1 Teknik Industri</p>
+        <div class="photo-frame">
+          <div class="photo">
+            <img src="foto.jpg" alt="Foto Valsha Sefitania Putri" onerror="this.remove()">
+            <span class="mono">VSP</span>
           </div>
-        </aside>
+          <div class="photo-caption">
+            <span>Jawa Barat, Indonesia</span>
+            <span>S1 Teknik Industri</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <div class="stats">
-      <div class="wrap stats-grid">
-        <div class="stat"><span class="stat-num">5+</span><p>Tahun pengalaman di administrasi dan operasional manufaktur</p></div>
-        <div class="stat"><span class="stat-num">4</span><p>Perusahaan, dari lini produksi hingga Human Resources</p></div>
-        <div class="stat"><span class="stat-num">S1</span><p>Teknik Industri, Universitas Pelita Bangsa</p></div>
+    <div class="strip" aria-hidden="true">
+      <div class="wrap">
+        <span>HR Administration</span>
+        <span>Recruitment</span>
+        <span>Data Management</span>
+        <span>People Operations</span>
+        <span>Open to opportunities</span>
       </div>
     </div>
 
     <div class="wrap">
       <section id="about">
-        <div class="section-head">
-          <div class="section-no">01 / TENTANG</div>
-          <div>
-            <h2>Menghubungkan ketelitian operasional dengan people process.</h2>
-            <p class="section-intro">Profil singkat dan arah profesional saya.</p>
-          </div>
+        <div class="sec-head">
+          <div class="sec-title"><span class="sec-num">01</span><h2>Tentang</h2></div>
+          <p class="sec-note">Lima tahun di administrasi operasional manufaktur, sekarang menuju Human Resources.</p>
         </div>
         <div class="about-grid">
           <div class="about-copy">
             <p>Lulusan S1 Teknik Industri dengan pengalaman 5 tahun di perusahaan manufaktur dalam administrasi operasional. Terbiasa mengelola data, dokumentasi, inventaris, memastikan akurasi informasi, serta berkoordinasi lintas tim.</p>
             <p>Saat ini berfokus mengembangkan karier di bidang Human Resources. Memiliki pengalaman sebagai Human Resources Assistant serta pengalaman Recruitment dan pelatihan HRGA Administration.</p>
           </div>
-          <div class="fact-card">
+          <div class="facts">
             <div class="fact"><span>Bidang</span><span>Human Resources</span></div>
-            <div class="fact"><span>Spesialisasi minat</span><span>HR Admin &amp; Recruitment</span></div>
+            <div class="fact"><span>Fokus</span><span>HR Admin &amp; Recruitment</span></div>
             <div class="fact"><span>Tools</span><span>Microsoft Office, Google Workspace</span></div>
-            <div class="fact"><span>Pengalaman</span><span>Administrasi &amp; manufaktur</span></div>
+            <div class="fact"><span>Latar belakang</span><span>Administrasi &amp; manufaktur</span></div>
+            <div class="fact"><span>Status</span><span>Terbuka untuk peluang</span></div>
           </div>
         </div>
       </section>
 
-      <section id="skills">
-        <div class="section-head">
-          <div class="section-no">02 / KEAHLIAN</div>
-          <div>
-            <h2>Hal yang saya kerjakan dengan baik.</h2>
-            <p class="section-intro">Kompetensi yang tercantum dalam profil dan pengalaman kerja.</p>
-          </div>
+      <section id="competences">
+        <div class="sec-head">
+          <div class="sec-title"><span class="sec-num">02</span><h2>Competences</h2></div>
+          <p class="sec-note">Kompetensi yang tercantum dalam profil dan pengalaman kerja.</p>
         </div>
-        <div class="skill-grid">
-          <article class="skill reveal"><small>01</small><h3>HR Administration</h3><p>Dasar administrasi HR dan pengelolaan dokumentasi.</p></article>
-          <article class="skill reveal"><small>02</small><h3>Recruitment</h3><p>Pengalaman Recruitment dan pemahaman dasar Recruitment Administration.</p></article>
-          <article class="skill reveal"><small>03</small><h3>Data Management</h3><p>Data entry, pembaruan data, verifikasi, dan menjaga akurasi informasi.</p></article>
-          <article class="skill reveal"><small>04</small><h3>Microsoft Office</h3><p>Penggunaan aplikasi Microsoft Office untuk mendukung pekerjaan administrasi.</p></article>
-          <article class="skill reveal"><small>05</small><h3>Google Workspace</h3><p>Penggunaan Google Workspace untuk kolaborasi dan pekerjaan harian.</p></article>
-          <article class="skill reveal"><small>06</small><h3>Operational Coordination</h3><p>Koordinasi lintas tim, pengelolaan inventaris, serta kepatuhan pada SOP dan WI.</p></article>
+        <div class="comp-grid">
+          <article class="comp reveal"><div class="comp-no">01</div><h3>HR Administration</h3><p>Dasar administrasi HR dan pengelolaan dokumentasi karyawan.</p></article>
+          <article class="comp reveal"><div class="comp-no">02</div><h3>Recruitment</h3><p>Pengalaman Recruitment dan pemahaman dasar Recruitment Administration.</p></article>
+          <article class="comp reveal"><div class="comp-no">03</div><h3>Data Management</h3><p>Data entry, pembaruan data, verifikasi, dan menjaga akurasi informasi.</p></article>
+          <article class="comp reveal"><div class="comp-no">04</div><h3>Microsoft Office</h3><p>Aplikasi Microsoft Office untuk mendukung pekerjaan administrasi harian.</p></article>
+          <article class="comp reveal"><div class="comp-no">05</div><h3>Google Workspace</h3><p>Kolaborasi dan pekerjaan harian memakai Google Workspace.</p></article>
+          <article class="comp reveal"><div class="comp-no">06</div><h3>Operational Coordination</h3><p>Koordinasi lintas tim, pengelolaan inventaris, serta kepatuhan pada SOP dan WI.</p></article>
         </div>
       </section>
+    </div>
 
+    <section class="showcase" id="showcase">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-title"><span class="sec-num">03</span><h2>Pelatihan &amp; Sertifikasi</h2></div>
+          <p class="sec-note">Bekal yang mendukung perpindahan ke bidang Human Resources.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <div>
+              <div class="tag">Pelatihan</div>
+              <h3>HRGA Administration</h3>
+              <p>Pelatihan administrasi HR dan GA yang menjadi dasar pemahaman proses HR.</p>
+            </div>
+            <div class="meta">Human Resources</div>
+          </article>
+          <article class="card reveal">
+            <div>
+              <div class="tag">Kompetensi</div>
+              <h3>Recruitment Administration</h3>
+              <p>Pemahaman dasar alur recruitment dan administrasinya.</p>
+            </div>
+            <div class="meta">Human Resources</div>
+          </article>
+          <article class="card reveal">
+            <div>
+              <div class="tag">Pengalaman</div>
+              <h3>HR Assistant</h3>
+              <p>Peran aktif di Human Resources sejak Oktober 2026 di ShiningVision.</p>
+            </div>
+            <div class="meta">ShiningVision · 2026</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
       <section id="experience">
-        <div class="section-head">
-          <div class="section-no">03 / PENGALAMAN</div>
-          <div>
-            <h2>Perjalanan profesional.</h2>
-            <p class="section-intro">Pengalaman kerja dari operasional manufaktur hingga bidang Human Resources.</p>
-          </div>
+        <div class="sec-head">
+          <div class="sec-title"><span class="sec-num">04</span><h2>Pengalaman</h2></div>
+          <p class="sec-note">Dari lini produksi dan administrasi operasional hingga Human Resources.</p>
         </div>
-        <div class="timeline">
+        <div class="jobs">
           <article class="job reveal">
-            <div class="job-date">Oktober 2026 – Sekarang · Bekasi, Jawa Barat</div>
-            <div class="job-body">
+            <div class="job-when"><b>Okt 2026</b>Sekarang · Bekasi</div>
+            <div>
               <h3>Human Resources Assistant</h3>
               <div class="job-company">ShiningVision</div>
               <ul><li>Berkarier sebagai Human Resources Assistant.</li></ul>
             </div>
           </article>
           <article class="job reveal">
-            <div class="job-date">Agustus 2024 – Agustus 2026 · Cikarang Selatan, Jawa Barat</div>
-            <div class="job-body">
+            <div class="job-when"><b>2024 — 2026</b>Agustus · Cikarang Selatan</div>
+            <div>
               <h3>Delivery Expensive Parts (Operator)</h3>
               <div class="job-company">PT Indonesia Epson Industry</div>
               <ul>
-                <li>Melakukan data entry dan pembaruan data barang masuk dan keluar melalui SAP serta sistem internal perusahaan.</li>
-                <li>Melakukan verifikasi stock opname untuk menjaga akurasi inventaris dan meminimalkan selisih stok.</li>
+                <li>Data entry dan pembaruan data barang masuk dan keluar melalui SAP serta sistem internal perusahaan.</li>
+                <li>Verifikasi stock opname untuk menjaga akurasi inventaris dan meminimalkan selisih stok.</li>
                 <li>Memantau ketersediaan material dan memastikan distribusi ke lini produksi sesuai jadwal harian.</li>
                 <li>Memverifikasi tanggal kedaluwarsa material berdasarkan Work Instruction (WI).</li>
                 <li>Mengelola prosedur peminjaman dan pengembalian perangkat IT operasional sesuai SOP.</li>
@@ -463,21 +461,21 @@
             </div>
           </article>
           <article class="job reveal">
-            <div class="job-date">September 2022 – Mei 2024 · Bekasi, Jawa Barat</div>
-            <div class="job-body">
+            <div class="job-when"><b>2022 — 2024</b>September · Bekasi</div>
+            <div>
               <h3>Production Operator</h3>
               <div class="job-company">Fukoku Tokai Rubber Indonesia PT</div>
               <ul>
                 <li>Mengelola dan mengontrol stok barang ekspor sesuai alokasi permintaan pelanggan untuk mendukung on-time delivery.</li>
                 <li>Berkoordinasi dengan tim produksi dalam mengatur prioritas urgent batch saat terjadi perubahan jadwal.</li>
-                <li>Melakukan Quality Control 100% pada produk dumper rubber sesuai standar ekspor.</li>
+                <li>Quality Control 100% pada produk dumper rubber sesuai standar ekspor.</li>
                 <li>Memantau target output harian serta mendokumentasikan produk Not Good (NG) dan hasil inspeksi.</li>
               </ul>
             </div>
           </article>
           <article class="job reveal">
-            <div class="job-date">Agustus 2020 – Februari 2022 · Bekasi, Jawa Barat</div>
-            <div class="job-body">
+            <div class="job-when"><b>2020 — 2022</b>Agustus · Bekasi</div>
+            <div>
               <h3>Production Operator</h3>
               <div class="job-company">MIKUNI INDONESIA, PT</div>
               <ul>
@@ -491,14 +489,10 @@
       </section>
 
       <section id="education">
-        <div class="section-head">
-          <div class="section-no">04 / PENDIDIKAN</div>
-          <div>
-            <h2>Fondasi akademik.</h2>
-            <p class="section-intro">Pendidikan formal yang membentuk dasar analitis dan pemahaman proses kerja.</p>
-          </div>
+        <div class="sec-head">
+          <div class="sec-title"><span class="sec-num">05</span><h2>Pendidikan</h2></div>
         </div>
-        <div class="education reveal">
+        <div class="edu reveal">
           <div>
             <h3>Universitas Pelita Bangsa (UPB)</h3>
             <p>Bachelor's Degree · Teknik Industri</p>
@@ -508,15 +502,15 @@
       </section>
     </div>
 
-    <section class="contact" id="contact">
+    <section class="connect" id="connect">
       <div class="wrap">
-        <div class="eyebrow">05 / KONTAK</div>
+        <div class="label">06 / Connect</div>
         <h2>Mari terhubung dan berdiskusi.</h2>
-        <p class="contact-copy">Terbuka untuk membangun koneksi profesional dan kesempatan berkembang di bidang Human Resources.</p>
-        <div class="contact-grid">
-          <div class="contact-item"><small>Email</small><a href="mailto:putrivalsha06@gmail.com">putrivalsha06@gmail.com</a></div>
-          <div class="contact-item"><small>Telepon / WhatsApp</small><a href="tel:+6281289074157">+62 812-8907-4157</a></div>
-          <div class="contact-item"><small>LinkedIn</small><a href="https://www.linkedin.com/in/valsha-sefitania-putri-994023191" target="_blank" rel="noopener noreferrer">Valsha Sefitania Putri ↗</a></div>
+        <p class="lead">Terbuka untuk membangun koneksi profesional dan kesempatan berkembang di bidang Human Resources.</p>
+        <div class="links">
+          <div class="link"><small>Email</small><a href="mailto:putrivalsha06@gmail.com">putrivalsha06@gmail.com</a></div>
+          <div class="link"><small>Telepon / WhatsApp</small><a href="tel:+6281289074157">+62 812-8907-4157</a></div>
+          <div class="link"><small>LinkedIn</small><a href="https://www.linkedin.com/in/valsha-sefitania-putri-994023191" target="_blank" rel="noopener noreferrer">valsha-sefitania-putri ↗</a></div>
         </div>
       </div>
     </section>
@@ -525,13 +519,12 @@
   <footer>
     <div class="wrap">
       <span>© <span id="year">2026</span> Valsha Sefitania Putri</span>
-      <span>Designed with simplicity &amp; purpose.</span>
+      <span>Human Resources Portfolio</span>
     </div>
   </footer>
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
-
     const items = document.querySelectorAll(".reveal");
     if ("IntersectionObserver" in window) {
       const io = new IntersectionObserver((entries) => {
@@ -541,7 +534,7 @@
             io.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+      }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
       items.forEach((el) => io.observe(el));
     } else {
       items.forEach((el) => el.classList.add("is-visible"));
