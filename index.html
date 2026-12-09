@@ -4,32 +4,42 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0b1729">
-  <meta name="description" content="Portofolio Valsha Sefitania Putri â€” Human Resources, HR Administration, Recruitment, dan HR Operations.">
+  <meta name="description" content="Portofolio Valsha Sefitania Putri - Human Resources, HR Administration, Recruitment, dan HR Operations.">
   <title>Valsha Sefitania Putri | HR Portfolio</title>
   <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
     :root {
-      --navy: #0b1729;
-      --navy-2: #12233b;
-      --navy-3: #1b3049;
-      --cream: #f7f4ed;
-      --paper: #fffdf8;
-      --ink: #101a2a;
-      --muted: #5f6b7d;
-      --line: #e2dcd0;
-      --gold: #c8a05a;
-      --gold-soft: #f0e3c8;
+      --ink: #1f2a3d;
+      --muted: #5a6578;
+      --paper: #ffffff;
+      --bg: #f8f7f4;
+      --bg-warm: #fbf6f1;
+      --bg-cool: #f2f6fa;
+      --bg-lilac: #f6f3f9;
+      --line: #e6e1da;
+      --navy: #243b6b;
+      --plum: #5a3f7a;
+      --teal: #2f7d7a;
+      --coral: #d97c5a;
+      --gold: #c89a5b;
+      --gold-soft: #f6ecd8;
       --radius: 4px;
       --width: 1140px;
-      --sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      --mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", Consolas, monospace;
-      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      --sans: "Plus Jakarta Sans", "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono: "Plus Jakarta Sans", "Segoe UI", Roboto, Arial, sans-serif;
+      --serif: "Plus Jakarta Sans", "Segoe UI", Roboto, Arial, sans-serif;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
     body {
-      margin: 0; background: var(--cream); color: var(--ink);
+      margin: 0; color: var(--ink);
       font-family: var(--sans); line-height: 1.65;
       -webkit-font-smoothing: antialiased;
+      background:
+        radial-gradient(900px 500px at 8% 10%, rgba(217, 124, 90, 0.10), transparent 60%),
+        radial-gradient(700px 420px at 92% 18%, rgba(47, 125, 122, 0.10), transparent 60%),
+        radial-gradient(800px 500px at 50% 90%, rgba(90, 63, 122, 0.08), transparent 60%),
+        linear-gradient(180deg, #fbf8f4 0%, #f4f7fa 40%, #f8f5f8 100%);
     }
     a { color: inherit; text-decoration: none; }
     .wrap { width: min(var(--width), calc(100% - 52px)); margin: 0 auto; }
@@ -39,49 +49,51 @@
     /* ---------- Top bar ---------- */
     header {
       position: sticky; top: 0; z-index: 50;
-      background: rgba(11, 23, 41, .92);
+      background: rgba(36, 59, 107, 0.94);
       backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(200, 160, 90, .22);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
     }
     nav {
       min-height: 70px; display: flex; align-items: center;
-      justify-content: space-between; gap: 22px; color: #f4efe4;
+      justify-content: space-between; gap: 22px; color: #f6f4f1;
     }
     .brand {
       display: flex; align-items: center; gap: 12px;
       font-size: .94rem; font-weight: 700; letter-spacing: -.01em;
     }
     .brand-mark {
-      width: 30px; height: 30px; display: grid; place-items: center;
-      border: 1px solid var(--gold); color: var(--gold);
-      font-family: var(--mono); font-size: .62rem; letter-spacing: .08em;
+      width: 32px; height: 32px; display: grid; place-items: center;
+      border: 1px solid rgba(255,255,255,0.55); color: #fff;
+      font-size: .62rem; letter-spacing: .06em; font-weight: 700;
+      background: linear-gradient(135deg, rgba(217,124,90,0.35), rgba(47,125,122,0.35));
     }
     .brand small {
-      display: block; font-family: var(--mono); font-size: .58rem;
-      letter-spacing: .2em; color: #9aa7b8; font-weight: 400; text-transform: uppercase;
+      display: block; font-size: .6rem;
+      letter-spacing: .16em; color: #d7dce8; font-weight: 500; text-transform: uppercase;
     }
-    .nav-links { display: flex; align-items: center; gap: 28px; font-size: .82rem; color: #c3cbd8; }
+    .nav-links { display: flex; align-items: center; gap: 24px; font-size: .83rem; color: #e4e8f0; }
     .nav-links a { transition: color .2s ease; }
-    .nav-links a:hover { color: var(--gold); }
+    .nav-links a:hover { color: #ffd9c9; }
     .nav-links .cta {
-      color: var(--navy); background: var(--gold); padding: 9px 17px;
-      font-weight: 650; letter-spacing: .01em; transition: background .2s ease, transform .2s ease;
+      color: #243b6b; background: #f3d9c9; padding: 9px 17px;
+      font-weight: 700; letter-spacing: .01em; transition: background .2s ease, transform .2s ease;
+      border-radius: 3px;
     }
-    .nav-links .cta:hover { background: #d9b473; transform: translateY(-1px); }
+    .nav-links .cta:hover { background: #fff; transform: translateY(-1px); }
 
     /* ---------- Hero ---------- */
     .hero {
-      position: relative; overflow: hidden; color: #f4efe4;
+      position: relative; overflow: hidden; color: #f7f5f2;
       background:
-        radial-gradient(900px 460px at 78% 8%, rgba(200, 160, 90, .16), transparent 62%),
-        radial-gradient(700px 500px at 4% 96%, rgba(27, 48, 73, .9), transparent 70%),
-        var(--navy);
+        radial-gradient(900px 460px at 80% 10%, rgba(217, 124, 90, 0.28), transparent 62%),
+        radial-gradient(700px 500px at 10% 90%, rgba(47, 125, 122, 0.30), transparent 70%),
+        linear-gradient(135deg, #243b6b 0%, #4a3570 45%, #2a6f72 100%);
     }
     .hero::before {
-      content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+      content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .35;
       background-image:
-        linear-gradient(rgba(200, 160, 90, .07) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(200, 160, 90, .07) 1px, transparent 1px);
+        linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px);
       background-size: 88px 88px;
       mask-image: linear-gradient(180deg, #000 10%, transparent 92%);
     }
@@ -90,138 +102,143 @@
       gap: 64px; align-items: center; padding: 92px 0 84px;
     }
     .label {
-      font-family: var(--mono); font-size: .68rem; letter-spacing: .22em;
-      text-transform: uppercase; color: var(--gold);
+      font-size: .72rem; letter-spacing: .18em;
+      text-transform: uppercase; color: #f2d7c8; font-weight: 700;
     }
     .slogan {
-      margin: 22px 0 0; font-size: clamp(2.55rem, 5.6vw, 4.6rem);
-      line-height: 1.02; letter-spacing: -.045em; font-weight: 800;
+      margin: 22px 0 0; font-size: clamp(2.4rem, 5.4vw, 4.4rem);
+      line-height: 1.05; letter-spacing: -.035em; font-weight: 800;
       text-transform: uppercase;
     }
-    .slogan em { font-style: normal; color: var(--gold); }
+    .slogan em { font-style: normal; color: #ffd2bf; }
     .hero-name {
-      margin: 26px 0 0; padding-top: 22px; border-top: 1px solid rgba(200, 160, 90, .28);
-      font-size: 1.15rem; font-weight: 650; letter-spacing: -.01em;
+      margin: 26px 0 0; padding-top: 22px; border-top: 1px solid rgba(255,255,255, .25);
+      font-size: 1.18rem; font-weight: 700; letter-spacing: -.01em;
     }
     .hero-role {
-      margin: 6px 0 0; color: #b9c3d1; font-size: .9rem; letter-spacing: .02em;
+      margin: 6px 0 0; color: #e3e7ef; font-size: .92rem; letter-spacing: .01em;
     }
-    .hero-role span + span::before { content: " Â· "; color: var(--gold); }
+    .hero-role span + span::before { content: " ? "; color: #ffd2bf; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
     .btn {
       display: inline-flex; align-items: center; gap: 8px;
-      padding: 13px 22px; font-size: .84rem; font-weight: 650;
-      border: 1px solid var(--gold); background: var(--gold); color: var(--navy);
+      padding: 13px 22px; font-size: .84rem; font-weight: 700;
+      border: 1px solid #f2d7c8; background: #f2d7c8; color: #243b6b;
       transition: background .2s ease, color .2s ease, transform .2s ease;
+      border-radius: 3px;
     }
-    .btn:hover { background: #d9b473; transform: translateY(-2px); }
-    .btn.ghost { background: transparent; color: #f4efe4; border-color: rgba(244, 239, 228, .3); }
-    .btn.ghost:hover { border-color: var(--gold); color: var(--gold); background: transparent; }
+    .btn:hover { background: #fff; transform: translateY(-2px); }
+    .btn.ghost { background: transparent; color: #f7f5f2; border-color: rgba(255,255,255, .45); }
+    .btn.ghost:hover { border-color: #fff; color: #fff; background: rgba(255,255,255,0.08); }
 
     .photo-frame { position: relative; justify-self: end; width: 100%; max-width: 396px; }
     .photo-frame::after {
       content: ""; position: absolute; inset: 18px -18px -18px 18px;
-      border: 1px solid rgba(200, 160, 90, .45); z-index: 0;
+      border: 1px solid rgba(255, 210, 191, .55); z-index: 0;
     }
     .photo {
       position: relative; z-index: 1; aspect-ratio: 4 / 5; overflow: hidden;
-      background: linear-gradient(155deg, var(--navy-3), #0e1c30);
-      border: 1px solid rgba(200, 160, 90, .35);
+      background: linear-gradient(155deg, #5a3f7a, #2a6f72);
+      border: 1px solid rgba(255,255,255, .25);
       display: grid; place-items: center;
     }
-    .photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+    .photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block; }
     .photo .mono {
-      font-family: var(--serif); font-size: clamp(3.4rem, 7vw, 4.8rem);
-      letter-spacing: -.02em; color: rgba(240, 227, 200, .55);
+      font-size: clamp(3rem, 7vw, 4.4rem);
+      letter-spacing: -.02em; color: rgba(255,255,255, .72); font-weight: 800;
     }
     .photo-caption {
       position: relative; z-index: 1; margin-top: 30px;
       display: flex; justify-content: space-between; gap: 12px;
-      font-family: var(--mono); font-size: .62rem; letter-spacing: .16em;
-      text-transform: uppercase; color: #93a0b2;
+      font-size: .68rem; letter-spacing: .12em;
+      text-transform: uppercase; color: #e6d6cf; font-weight: 600;
     }
 
     /* ---------- Marquee strip ---------- */
     .strip {
-      background: var(--gold); color: var(--navy);
-      border-top: 1px solid #b48c43; border-bottom: 1px solid #b48c43;
+      background: linear-gradient(90deg, #d97c5a 0%, #c89a5b 35%, #4f9a97 70%, #7a6bb0 100%);
+      color: #fff;
     }
     .strip .wrap {
       display: flex; flex-wrap: wrap; justify-content: space-between;
-      gap: 10px 28px; padding: 13px 0;
-      font-family: var(--mono); font-size: .66rem; letter-spacing: .18em; text-transform: uppercase;
+      gap: 10px 28px; padding: 14px 0;
+      font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700;
     }
     .strip span { display: inline-flex; align-items: center; gap: 10px; }
-    .strip span::before { content: ""; width: 5px; height: 5px; background: var(--navy); transform: rotate(45deg); }
+    .strip span::before { content: ""; width: 5px; height: 5px; background: #fff; border-radius: 50%; opacity: .9; }
 
     /* ---------- Sections ---------- */
     section { padding: 92px 0; }
     .sec-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; margin-bottom: 44px; }
     .sec-title { display: flex; align-items: baseline; gap: 18px; }
     .sec-num {
-      font-family: var(--serif); font-size: clamp(2.4rem, 5vw, 3.6rem);
-      line-height: 1; color: transparent; -webkit-text-stroke: 1px var(--gold);
-      letter-spacing: -.03em;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      line-height: 1; color: transparent;
+      background: linear-gradient(135deg, #d97c5a, #7a6bb0, #2f7d7a);
+      -webkit-background-clip: text; background-clip: text;
+      letter-spacing: -.03em; font-weight: 800;
     }
     h2 {
       margin: 0; font-size: clamp(1.55rem, 3vw, 2.2rem);
-      letter-spacing: -.03em; line-height: 1.15; font-weight: 750;
+      letter-spacing: -.03em; line-height: 1.15; font-weight: 800; color: #1f2a3d;
     }
-    .sec-note { color: var(--muted); font-size: .84rem; max-width: 330px; text-align: right; }
+    .sec-note { color: var(--muted); font-size: .86rem; max-width: 340px; text-align: right; line-height: 1.7; }
 
     /* About */
     .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 60px; }
     .about-copy p { margin: 0 0 16px; color: var(--muted); font-size: 1rem; }
     .about-copy p:last-child { margin-bottom: 0; }
-    .facts { border-top: 1px solid var(--line); }
+    .facts { border-top: 1px solid var(--line); background: rgba(255,255,255,0.55); padding: 0 18px; border-radius: 4px; }
     .fact {
       display: flex; justify-content: space-between; gap: 18px;
       padding: 14px 0; border-bottom: 1px solid var(--line); font-size: .88rem;
     }
-    .fact span:first-child { color: var(--muted); font-family: var(--mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; }
-    .fact span:last-child { font-weight: 600; text-align: right; }
+    .fact:last-child { border-bottom: 0; }
+    .fact span:first-child { color: #6a5d86; font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; }
+    .fact span:last-child { font-weight: 600; text-align: right; color: #243b6b; }
 
     /* Competences */
-    .comp-grid { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
+    .comp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
     .comp {
-      position: relative; padding: 26px 30px 26px 0;
+      position: relative; padding: 28px 30px 28px 0;
       border-bottom: 1px solid var(--line);
     }
     .comp:nth-child(odd) { padding-right: 44px; }
     .comp:nth-child(even) { padding-left: 44px; border-left: 1px solid var(--line); }
     .comp-no {
-      font-family: var(--mono); font-size: .66rem; letter-spacing: .18em; color: var(--gold);
+      font-size: .72rem; letter-spacing: .12em; color: #d97c5a; font-weight: 700;
     }
-    .comp h3 { margin: 10px 0 6px; font-size: 1.05rem; letter-spacing: -.015em; font-weight: 700; }
+    .comp h3 { margin: 10px 0 6px; font-size: 1.05rem; letter-spacing: -.015em; font-weight: 700; color: #243b6b; }
     .comp p { margin: 0; color: var(--muted); font-size: .88rem; max-width: 380px; }
-    .comp::after {
-      content: "â†’"; position: absolute; right: 26px; bottom: 24px;
-      color: var(--gold); opacity: 0; transition: opacity .25s ease, transform .25s ease;
-    }
-    .comp:hover::after { opacity: 1; transform: translateX(4px); }
 
     /* Showcase */
-    .showcase { background: var(--navy); color: #f4efe4; }
-    .showcase .sec-note { color: #a4b0c0; }
-    .showcase .sec-num { -webkit-text-stroke-color: rgba(200, 160, 90, .8); }
+    .showcase {
+      background: linear-gradient(135deg, #2a3f72 0%, #5a3f7a 45%, #2f7d7a 100%);
+      color: #f6f4f2;
+    }
+    .showcase h2 { color: #fff; }
+    .showcase .sec-note { color: #e6deea; }
+    .showcase .sec-num { background: linear-gradient(135deg, #ffd2bf, #f3e0a6, #bde8e5); -webkit-background-clip: text; background-clip: text; color: transparent; }
     .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
     .card {
       display: flex; flex-direction: column; justify-content: space-between;
       min-height: 236px; padding: 24px;
-      background: var(--navy-2); border: 1px solid rgba(200, 160, 90, .22);
+      background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.20);
       transition: border-color .25s ease, transform .25s ease, background .25s ease;
+      backdrop-filter: blur(4px);
+      border-radius: 4px;
     }
-    .card:hover { border-color: var(--gold); transform: translateY(-4px); background: #16293f; }
+    .card:hover { border-color: rgba(255,210,191,0.8); transform: translateY(-4px); background: rgba(255,255,255,0.15); }
     .card .tag {
-      font-family: var(--mono); font-size: .62rem; letter-spacing: .18em;
-      text-transform: uppercase; color: var(--gold);
+      font-size: .66rem; letter-spacing: .14em;
+      text-transform: uppercase; color: #ffd9c9; font-weight: 700;
     }
-    .card h3 { margin: 16px 0 8px; font-size: 1.06rem; letter-spacing: -.015em; font-weight: 650; }
-    .card p { margin: 0; color: #aeb9c8; font-size: .86rem; }
+    .card h3 { margin: 16px 0 8px; font-size: 1.08rem; letter-spacing: -.015em; font-weight: 700; color: #fff; }
+    .card p { margin: 0; color: #edf0f5; font-size: .87rem; line-height: 1.75; }
     .card .meta {
-      margin-top: 26px; padding-top: 14px; border-top: 1px solid rgba(200, 160, 90, .2);
-      font-family: var(--mono); font-size: .64rem; letter-spacing: .1em;
-      text-transform: uppercase; color: #8e9bad;
+      margin-top: 26px; padding-top: 14px; border-top: 1px solid rgba(255,255,255, .2);
+      font-size: .68rem; letter-spacing: .08em;
+      text-transform: uppercase; color: #f0ddd2; font-weight: 600;
     }
 
     /* Experience */
@@ -230,47 +247,48 @@
       display: grid; grid-template-columns: .42fr 1.58fr; gap: 40px;
       padding: 28px 0; border-bottom: 1px solid var(--line);
     }
-    .job-when { font-family: var(--mono); font-size: .7rem; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; line-height: 1.9; }
-    .job-when b { display: block; color: var(--ink); font-weight: 600; letter-spacing: .04em; }
-    .job h3 { margin: 0; font-size: 1.08rem; letter-spacing: -.02em; font-weight: 700; }
-    .job-company { color: #9a7434; font-size: .86rem; font-weight: 600; margin: 3px 0 10px; }
+    .job-when { font-size: .74rem; letter-spacing: .04em; color: var(--muted); line-height: 1.9; font-weight: 500; }
+    .job-when b { display: block; color: #2f7d7a; font-weight: 700; letter-spacing: .02em; font-size: .82rem; }
+    .job h3 { margin: 0; font-size: 1.08rem; letter-spacing: -.02em; font-weight: 700; color: #243b6b; }
+    .job-company { color: #c96b5c; font-size: .88rem; font-weight: 700; margin: 3px 0 10px; }
     .job ul { margin: 0; padding-left: 17px; color: var(--muted); font-size: .89rem; }
     .job li + li { margin-top: 5px; }
 
     /* Education */
     .edu {
       display: flex; justify-content: space-between; align-items: center; gap: 26px;
-      background: var(--paper); border: 1px solid var(--line); border-left: 3px solid var(--gold);
-      padding: 28px 32px;
+      background: linear-gradient(135deg, #fffaf6, #f4f8fb);
+      border: 1px solid #eadfd6; border-left: 4px solid #d97c5a;
+      padding: 28px 32px; border-radius: 4px;
     }
-    .edu h3 { margin: 0; font-size: 1.04rem; letter-spacing: -.015em; }
+    .edu h3 { margin: 0; font-size: 1.06rem; letter-spacing: -.015em; color: #243b6b; }
     .edu p { margin: 5px 0 0; color: var(--muted); font-size: .87rem; }
-    .edu .year { font-family: var(--mono); font-size: .7rem; letter-spacing: .1em; color: #8a6a2e; text-transform: uppercase; white-space: nowrap; }
+    .edu .year { font-size: .74rem; letter-spacing: .06em; color: #2f7d7a; font-weight: 700; white-space: nowrap; }
 
     /* Connect */
-    .connect { background: var(--navy-2); color: #f4efe4; }
-    .connect .label { color: var(--gold); }
+    .connect { background: linear-gradient(135deg, #243b6b 0%, #4a3570 50%, #2f7d7a 100%); color: #f6f4f2; }
+    .connect .label { color: #ffd9c9; }
     .connect h2 { color: #fff; margin: 18px 0 16px; font-size: clamp(1.8rem, 4vw, 2.8rem); max-width: 640px; }
-    .connect .lead { color: #b6c0ce; max-width: 520px; margin: 0; }
-    .links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 44px; border-top: 1px solid rgba(200, 160, 90, .25); }
+    .connect .lead { color: #e8eaef; max-width: 520px; margin: 0; }
+    .links { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0; margin-top: 44px; border-top: 1px solid rgba(255,255,255, .22); }
     .link {
-      padding: 22px 26px 22px 0; border-bottom: 1px solid rgba(200, 160, 90, .15);
+      padding: 22px 26px 22px 0; border-bottom: 1px solid rgba(255,255,255, .15);
       transition: color .2s ease;
     }
-    .link + .link { padding-left: 26px; border-left: 1px solid rgba(200, 160, 90, .15); }
+    .link:nth-child(even) { padding-left: 26px; border-left: 1px solid rgba(255,255,255, .15); }
     .link small {
-      display: block; font-family: var(--mono); font-size: .62rem;
-      letter-spacing: .18em; text-transform: uppercase; color: #8e9bad; margin-bottom: 8px;
+      display: block; font-size: .66rem;
+      letter-spacing: .14em; text-transform: uppercase; color: #ffd9c9; margin-bottom: 8px; font-weight: 700;
     }
-    .link a { font-size: .92rem; overflow-wrap: anywhere; }
-    .link a:hover { color: var(--gold); }
+    .link a { font-size: .92rem; overflow-wrap: anywhere; color: #fff; }
+    .link a:hover { color: #ffd9c9; }
 
     footer {
-      background: var(--navy); color: #8b97a8;
-      padding: 22px 0; font-size: .74rem;
+      background: #1f2f52; color: #d8dde6;
+      padding: 22px 0; font-size: .76rem;
     }
     footer .wrap { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
-    footer span:last-child { font-family: var(--mono); letter-spacing: .12em; text-transform: uppercase; font-size: .62rem; }
+    footer span:last-child { letter-spacing: .1em; text-transform: uppercase; font-size: .66rem; font-weight: 600; }
 
     .reveal { opacity: 0; transform: translateY(14px); transition: opacity .65s ease, transform .65s ease; }
     .reveal.is-visible { opacity: 1; transform: none; }
@@ -297,7 +315,7 @@
       .cards { grid-template-columns: 1fr; }
       .job { grid-template-columns: 1fr; gap: 10px; }
       .links { grid-template-columns: 1fr; }
-      .link + .link { padding-left: 0; border-left: 0; }
+      .link:nth-child(even) { padding-left: 0; border-left: 0; }
       .edu { flex-direction: column; align-items: flex-start; }
       .hero-actions .btn { flex: 1 1 auto; justify-content: center; }
     }
@@ -327,13 +345,13 @@
     <section class="hero">
       <div class="wrap">
         <div>
-          <div class="label">Portfolio Â· Human Resources Â· 2026</div>
+          <div class="label">Portfolio ? Human Resources ? 2026</div>
           <h1 class="slogan">Where people<br>meet <em>process.</em></h1>
           <div class="hero-name">Valsha Sefitania Putri</div>
           <p class="hero-role"><span>HR Generalist</span><span>HR Administration</span><span>Recruitment</span></p>
           <div class="hero-actions">
-            <a class="btn" href="#connect">Hubungi Saya â†—</a>
-            <a class="btn ghost" href="https://www.linkedin.com/in/valsha-sefitania-putri-994023191" target="_blank" rel="noopener noreferrer">LinkedIn â†—</a>
+            <a class="btn" href="#connect">Hubungi Saya &rarr;</a>
+            <a class="btn ghost" href="https://www.linkedin.com/in/valsha-sefitania-putri-994023191" target="_blank" rel="noopener noreferrer">LinkedIn &rarr;</a>
           </div>
         </div>
 
@@ -440,8 +458,17 @@
             <div>
               <div class="tag">Harisenin.com - HR</div>
               <h3>Perhitungan THP Karyawan</h3>
-              <p>Menghitung Take Home Pay berdasarkan data dan latar belakang karyawan, serta mempelajari regulasi Indonesia terkait kompensasi dan benefit (lembur, cuti, THR, jaminan, PPh 21).</p>
-              <p style="margin-top:10px;font-size:.8rem;"><a href="https://docs.google.com/spreadsheets/d/1RfRlbdqxNdsoEYCPz1uyzbtZriax1TAF/edit?usp=drive_link&ouid=111711334097121173789&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" style="color:#f0e3c8;text-decoration:underline;text-underline-offset:3px;">Spreadsheet THP &rarr;</a> &nbsp; <a href="https://drive.google.com/drive/folders/13WkN8vIIlScxuCUVhhQ7-0Qyc3cV9ZsT?usp=drive_link" target="_blank" rel="noopener noreferrer" style="color:#f0e3c8;text-decoration:underline;text-underline-offset:3px;">Regulasi &rarr;</a></p>
+              <p>Menghitung Take Home Pay (gaji bersih) berdasarkan data dan latar belakang karyawan.</p>
+              <p style="margin-top:10px;font-size:.8rem;"><a href="https://docs.google.com/spreadsheets/d/1RfRlbdqxNdsoEYCPz1uyzbtZriax1TAF/edit?usp=drive_link&ouid=111711334097121173789&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" style="color:#f0e3c8;text-decoration:underline;text-underline-offset:3px;">Spreadsheet THP &rarr;</a></p>
+            </div>
+            <div class="meta">November 2026 - Sekarang</div>
+          </article>
+          <article class="card reveal">
+            <div>
+              <div class="tag">Harisenin.com - HR</div>
+              <h3>Regulasi Kompensasi &amp; Benefit Karyawan</h3>
+              <p>Merangkum peraturan Indonesia yang mengatur kompensasi dan benefit karyawan, meliputi lembur, cuti, THR, jaminan, dan PPh 21.</p>
+              <p style="margin-top:10px;font-size:.8rem;"><a href="https://drive.google.com/drive/folders/13WkN8vIIlScxuCUVhhQ7-0Qyc3cV9ZsT?usp=drive_link" target="_blank" rel="noopener noreferrer" style="color:#f0e3c8;text-decoration:underline;text-underline-offset:3px;">Dokumen regulasi &rarr;</a></p>
             </div>
             <div class="meta">November 2026 - Sekarang</div>
           </article>
@@ -462,7 +489,7 @@
               <h3>Bootcamp Human Resources</h3>
               <div class="job-company">Harisenin.com</div>
               <ul>
-                <li>Proyek: End-to-End Recruitment (CV Screening, Sourcing, Interview, Onboarding, Offboarding), Manpower Planning, OKR Analysis, Employer Branding.</li>
+                <li>Proyek: End-to-End Recruitment (CV Screening, Sourcing, Interview, Onboarding, Offboarding), Manpower Planning, OKR Analysis, Employer Branding, Perhitungan THP, serta Regulasi Kompensasi &amp; Benefit Karyawan (lembur, cuti, THR, jaminan, PPh 21).</li>
                 <li>Materi: Talent Management, Recruitment Process, Interview and Writing Documents, People Development, Training and Development, HRIS Development.</li>
               </ul>
             </div>
@@ -517,7 +544,7 @@
         </div>
         <div class="jobs">
           <article class="job reveal">
-            <div class="job-when"><b>Okt 2026</b>Sekarang Â· Bekasi</div>
+            <div class="job-when"><b>Okt 2026</b>Sekarang ? Bekasi</div>
             <div>
               <h3>Human Resources Assistant</h3>
               <div class="job-company">ShiningVision</div>
@@ -525,21 +552,7 @@
             </div>
           </article>
           <article class="job reveal">
-            <div class="job-when"><b>2024 â€” 2026</b>Agustus Â· Cikarang Selatan</div>
-            <div>
-              <h3>Delivery Expensive Parts (Operator)</h3>
-              <div class="job-company">PT Indonesia Epson Industry</div>
-              <ul>
-                <li>Data entry dan pembaruan data barang masuk dan keluar melalui SAP serta sistem internal perusahaan.</li>
-                <li>Verifikasi stock opname untuk menjaga akurasi inventaris dan meminimalkan selisih stok.</li>
-                <li>Memantau ketersediaan material dan memastikan distribusi ke lini produksi sesuai jadwal harian.</li>
-                <li>Memverifikasi tanggal kedaluwarsa material berdasarkan Work Instruction (WI).</li>
-                <li>Mengelola prosedur peminjaman dan pengembalian perangkat IT operasional sesuai SOP.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="job reveal">
-            <div class="job-when"><b>2022 â€” 2024</b>September Â· Bekasi</div>
+            <div class="job-when"><b>2024 - 2026</b>Agustus ? Bekasi</div>
             <div>
               <h3>Production Operator</h3>
               <div class="job-company">Fukoku Tokai Rubber Indonesia PT</div>
@@ -552,7 +565,7 @@
             </div>
           </article>
           <article class="job reveal">
-            <div class="job-when"><b>2020 â€” 2022</b>Agustus Â· Bekasi</div>
+            <div class="job-when"><b>2020 - 2022</b>Agustus ? Bekasi</div>
             <div>
               <h3>Production Operator</h3>
               <div class="job-company">MIKUNI INDONESIA, PT</div>
@@ -573,9 +586,9 @@
         <div class="edu reveal">
           <div>
             <h3>Universitas Pelita Bangsa (UPB)</h3>
-            <p>Bachelor's Degree Â· Teknik Industri</p>
+            <p>Bachelor's Degree ? Teknik Industri</p>
           </div>
-          <div class="year">September 2020 â€“ Agustus 2024</div>
+          <div class="year">September 2020 - Agustus 2024</div>
         </div>
       </section>
     </div>
@@ -588,7 +601,7 @@
         <div class="links">
           <div class="link"><small>Email</small><a href="mailto:putrivalsha06@gmail.com">putrivalsha06@gmail.com</a></div>
           <div class="link"><small>Telepon / WhatsApp</small><a href="tel:+6281289074157">+62 812-8907-4157</a></div>
-          <div class="link"><small>LinkedIn</small><a href="https://www.linkedin.com/in/valsha-sefitania-putri-994023191" target="_blank" rel="noopener noreferrer">valsha-sefitania-putri â†—</a></div>
+          <div class="link"><small>LinkedIn</small><a href="https://www.linkedin.com/in/valsha-sefitania-putri-994023191" target="_blank" rel="noopener noreferrer">valsha-sefitania-putri &rarr;</a></div>
         </div>
       </div>
     </section>
@@ -596,7 +609,7 @@
 
   <footer>
     <div class="wrap">
-      <span>Â© <span id="year">2026</span> Valsha Sefitania Putri</span>
+      <span>&copy; <span id="year">2026</span> Valsha Sefitania Putri</span>
       <span>Human Resources Portfolio</span>
     </div>
   </footer>
